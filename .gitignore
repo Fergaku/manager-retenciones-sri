@@ -8,6 +8,10 @@ __pycache__/
 venv/
 env/
 
+# Local files
+media/
+staticfiles/
+
 # Django
 *.log
 local_settings.py
@@ -19,3 +23,13 @@ db.sqlite3
 
 # VS Code
 .vscode/
+
+# Comprobantes reales
+/comprobantes/
+*.pdf
+*.xml
+
+# Muestras ficticias
+!/samples/
+!/samples/*.pdf
+!/samples/*.xml
