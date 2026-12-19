@@ -1,0 +1,35 @@
+# GITIGNORE 
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Local files
+media/
+staticfiles/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Comprobantes reales
+/comprobantes/
+*.pdf
+*.xml
+
+# Muestras ficticias
+!/samples/
+!/samples/*.pdf
+!/samples/*.xml
